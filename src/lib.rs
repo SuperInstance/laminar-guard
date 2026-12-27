@@ -15,7 +15,7 @@
 //! heavy-traffic formula captures both signs:
 //!
 //! ```text
-//! E[wait] ~= rho/(1-rho) * (ca^2 + cs^2)/2 * E[service]
+//! E\[wait\] ~= rho/(1-rho) * (ca^2 + cs^2)/2 * E\[service\]
 //! ```
 //!
 //! This crate is that formula as a guard: feed it arrival/service
@@ -64,7 +64,7 @@ impl Guard {
         Self::new(rho, 1.0, cs)
     }
 
-    /// Kingman E[wait] / E[service]. `INFINITY` at rho >= 1 (unstable:
+    /// Kingman E\[wait\] / E\[service\]. `INFINITY` at rho >= 1 (unstable:
     /// queue grows without bound, no steady-state latency exists).
     pub fn wait_multiplier(&self) -> f64 {
         if self.rho >= 1.0 { return f64::INFINITY; }
