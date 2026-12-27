@@ -1,0 +1,9 @@
+[package]
+name = "laminar-guard"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Queueing-correct turbulence early warning: Kingman utilization x variability guard for latency phase transitions"
+repository = "https://github.com/SuperInstance/laminar-guard"
+keywords = ["queueing", "latency", "sre", "backpressure"]
+categories = ["algorithms"]
